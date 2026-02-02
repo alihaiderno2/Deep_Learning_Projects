@@ -1,6 +1,6 @@
 # Ignore the massive dataset
 dataset/
-
+guard_dataset/
 # Ignore virtual environment (never push this!)
 venv/
 .env
